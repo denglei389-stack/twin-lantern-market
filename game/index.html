@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lantern Market — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div class="brand">
+      <h1>Twin Lantern Market</h1>
+      <p id="scene-name">Scene 1 · Lantern Row</p>
+    </div>
+    <div class="stat" id="stat-left"><span class="stat-num" id="left-num">7</span><span class="stat-label">differences left</span></div>
+    <div class="stat"><span class="stat-num" id="time-num">2:30</span><span class="stat-label">time</span></div>
+    <div class="stat"><span class="stat-num" id="score-num">0</span><span class="stat-label">score</span></div>
+    <div class="stat"><span class="stat-num" id="combo-num">×1</span><span class="stat-label">combo</span></div>
+    <div class="stat"><span class="stat-num" id="mistake-num">♥♥♥</span><span class="stat-label">mistakes left</span></div>
+  </header>
+
+  <div id="stage-wrap">
+    <canvas id="stage" width="1280" height="560" aria-label="Two near-identical market pictures. Click a difference in either picture."></canvas>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <h2 id="overlay-title">Twin Lantern Market</h2>
+        <p id="overlay-text"></p>
+        <div id="overlay-buttons"></div>
+      </div>
+    </div>
+    <div id="toast" hidden></div>
+  </div>
+
+  <footer id="controls">
+    <button id="btn-hint" type="button">Hint <kbd>H</kbd> <span id="hint-count">(3)</span></button>
+    <button id="btn-pause" type="button">Pause <kbd>P</kbd></button>
+    <button id="btn-restart" type="button">Restart scene <kbd>R</kbd></button>
+    <button id="btn-sound" type="button">Sound <kbd>M</kbd></button>
+    <nav id="scene-tabs" aria-label="Scenes">
+      <button type="button" data-scene="0" class="tab active">1 · Lantern Row</button>
+      <button type="button" data-scene="1" class="tab">2 · Harbor Dawn</button>
+      <button type="button" data-scene="2" class="tab">3 · Glass Garden</button>
+    </nav>
+  </footer>
+  <p id="help">Click a difference in <b>either</b> picture — or move the brass ring with the
+    <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> keys and press <kbd>Enter</kbd> to mark it.
+    A wrong click costs a heart and breaks your combo. Hints cost 150 points and 10 seconds.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
